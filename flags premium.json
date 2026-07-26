@@ -1,0 +1,6320 @@
+[
+    {
+        "name": "DFIntTaskSchedulerTargetFps",
+        "value": "4444",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TextureCompositorActiveJobs",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFRMMaxGrassDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFRMMinGrassDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "RenderShadowmapBias",
+        "value": "75",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "CSGLevelOfDetailSwitchingDistanceL34",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "CSGLevelOfDetailSwitchingDistanceL23",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "CSGLevelOfDetailSwitchingDistanceL12",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "CSGLevelOfDetailSwitchingDistance",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TerrainArraySliceSize",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDataSenderRate",
+        "value": "19380",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "PerformanceControlTextureQualityBestUtility",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "RenderUseTextureManager224",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "IncludePowerSaverMode",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "EnablePowerTraceModule",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DebugForceFSMCPULightCulling",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DoNotSkipMipsBasedOnSystemMemoryPS",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DebugLimitMinTextureResolutionWhenSkipMips",
+        "value": "9999999999999999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TM2SkipMipsForUnstreamable2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DebugTextureManagerSkipMips",
+        "value": "3",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TextureQualityOverride",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TextureQualityOverrideEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DisablePostFx",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "TaskSchedulerLimitTargetFpsTo2402",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DebugDisplayFPS",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableMenuModernizationABTest2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagPrintFileAndLineForClampedPhysicalPropertyWarning",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsMemoryTelemetryHundredthsPercentage",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderGpuTextureCompressor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryEventIngest",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserSoundsUseRelativeVelocity2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableOTAMaterialTexture",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUseCorePhysicsSettings2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportClientAssetPreloadingEnabledIXP",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRobloxGuiBlurIntensity",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntAssetPreloading",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderCBRefactor2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAudioEnableVolumetricPanningForMeshes",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVoiceBetaBadge",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAudioPannerFiltering",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableNewInviteMenuIXP2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntCameraMaxZoomDistance",
+        "value": "999999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserPreventOldBubbleChatOverlap",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUITextureMaxUpdateDepth",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderDynamicResolutionScale8",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagESGamePerfMonitorEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagReducePhysicsReceiverAllocations",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVideoReportHardwareBufferMetrics",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCreatePhysicsDataAsync",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuChromeABTest2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportClientAssetPreloadingEnabled9",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNullCheckCloudsRendering",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderLocalLightUpdatesMin",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryPoint",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableMenuControlsABTest",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsSolverNumericalExplosionTelemetryHundrethsPercentage",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsCountLocalSimulatedTouchEventsHundredthsPercentage",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagPhysicsMechanismCacheOptimizeAlloc",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSendGeometryPhysicsAnalyticsBeforeDMClosing",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAudioUseVolumetricPanning",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRemoveGameInstanceIdFromPhysicsForAllGames",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugSSAOForce",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryV2Counter",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportClientAssetPreloadingDoingExperiment",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimStepPhysicsFixSelectiveSleep",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagPreventReturnOfElevatedPhysicsFPS",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntDirectionalAttenuationMaxPoints",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGamePhysicsMetricsReportingHundredthsPercentage",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagChatTranslationEnableSystemMessage",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuControls",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderMaxShadowAtlasUsageBeforeDownscale",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagPhysicsBatchHotrodAccessorMigration2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagQuaternionPoseCorrection",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugSkipMeshVoxelizer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserHideCharacterParticlesInFirstPerson",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugForceFutureIsBrightPhase3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableTexturePreloading",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUITextureMaxRenderTextureSize",
+        "value": "1024",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDisableDPIScale",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFontSizePadding",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimEditableMeshComputePhysicsFix",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugForceFutureIsBrightPhase2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRIDE7916StudioEmulatorFixCalibratePhysicalSize",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryV2Event",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPhysicalPropertiesRBXArrayToStdArray",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagMessageBusCallOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMemoryUtilityCurveTotalMemoryReserve",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAdServiceEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntHACDPointSampleDistApartTenths",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsAnalyticsIntervalSec",
+        "value": "300",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagControlBetaBadgeWithGuac",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSmoothTerrainPhysicsRayAabbSlop",
+        "value": "-9999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagReportPhysicsFPSStatsForInflux",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixGraphicsQuality",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntDebugForceMSAASamples",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagMSRefactor5",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDragDetectorUpdatesPhysicsPropertiesDuringDrag",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCloudsReflectOnWater",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBubbleChatConfigurationV2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppLegacyInputSettingRefactor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagBetaBadgeLearnMoreLinkFormview",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagHandleAltEnterFullscreenManually",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCullFactorPixelThresholdShadowMapLowQuality",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugRenderForceTechnologyVoxel",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAudioEnableVolumetricPanningForPolys",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugPauseVoxelizer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderPerformanceTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderShadowIntensity",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderNoLowFrmBloom",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableSoundPreloading",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryEphemeralStat",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagTranscodingResetPhysicsData",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuModernization",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsSolverExplosionsHundrethsPercentage",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryEphemeralCounter",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntTerrainOTAMaxTextureSize",
+        "value": "1024",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderLegacyShadowsQualityRefactor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxFrameBufferSize",
+        "value": "4",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGamePhysicsMetricsReportingSendEveryXSeconds",
+        "value": "300",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableFavoriteButtonForUgc",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportClientAssetPreloadingEnabledIXP2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringPartTexturePackTablePre2022",
+        "value": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"brick\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"cobblestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glass\":{\"ids\":[\"rbxassetid://7547304948\",\"rbxassetid://7546645118\"],\"color\":[255, 255, 255, 255]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"grass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"marble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"slate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"wood\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"woodplanks\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"leafygrass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"rock\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]}}",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUnifiedLightingBlendZone",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuChrome",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntDebugFRMOptionalMSAALevelOverride",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderLocalLightUpdatesMax",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMemoryUtilityCurveNumSegments",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDebugSimPhysicsSteppingMethodOverride",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSSAOMipLevels",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDontCreatePingJob",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimEnableStepPhysicsSelective",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAssetPreloadingIXP",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntMeshContentProviderForceCacheSize",
+        "value": "268435456",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringPartTexturePackTable2022",
+        "value": "{\"foil\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"asphalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"basalt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"brick\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"cobblestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"concrete\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"crackedlava\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"diamondplate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"fabric\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glacier\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"glass\":{\"ids\":[\"rbxassetid://98732842556\",\"rbxassetid://9438453972\"],\"color\":[255, 255, 255, 255]},\"granite\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"grass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ground\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"ice\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"leafygrass\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"limestone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"marble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"metal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"mud\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pavement\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"pebble\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"plastic\":{\"ids\":[\"\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"rock\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"corrodedmetal\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"salt\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sand\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"sandstone\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"slate\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"snow\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"wood\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]},\"woodplanks\":{\"ids\":[\"rbxassetid://0\",\"rbxassetid://0\"],\"color\":[255, 255, 255, 255]}}",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntReportDeviceInfoRollout",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntElevatedPhysicsFPSReportThresholdTenths",
+        "value": "585",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCoreGuiTypeSelfViewPresent",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDebugFRMQualityLevelOverride",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferD3D11",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsNOUCountHundredth",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFullscreenTitleBarTriggerDelayMillis",
+        "value": "3600000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferD3D11FL10",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNumAssetsMaxToPreload",
+        "value": "9999999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTrackCountryRegionAPIHundredthsPercent",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntReportPhysicsFPSStatsForInfluxHundredthsPercentage",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMemoryUtilityCurveBaseHundrethsPercent",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportClientAssetPreloadingDoingExperiment2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimClearNetworkPhysicsDataForAssembly",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSimAdornRendererAfterPhysicsSettingsChange",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSimPhysicsSteppingMethodStatsHundredthsPercentage",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagUIDoesNotDependOnPhysics",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntHSRClusterSymmetryDistancePercent",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSimEnableDCD16",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAudioOutputDevice",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagImproveShiftLockTransition",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsGLEnableHQShadersExclusion",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimOptimizeSetSize",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCommitToGraphicsQualityFix",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableMenuModernizationABTest",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVideoServiceAddHardwareCodecMetrics",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderCheckThreading",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagClampIncomingReplicationLag",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderGrassDetailStrands",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntAnimationLodFacsDistanceMax",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBubbleChatFromChatService",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserShowGuiHideToggles",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableQuickGameLaunch",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntGrassMovementReducedMotionFactor",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntUserIdPlayerNameLifetimeSeconds",
+        "value": "86400",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntDefaultMeshCacheSizeMB",
+        "value": "256",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderMeshOptimizeVertexBuffer",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBetaBadgeLearnMore",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugCheckRenderThreading",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuDurationLogger",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringTerrainMaterialTablePre2022",
+        "value": "",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableMeshPreloading2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableReportAbuseMenuLayerOnV3",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugPerfMode",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderLocalLightFadeInMs_enabled",
+        "value": "99999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFastGPULightCulling3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntAnimationLodFacsDistanceMin",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringVoiceBetaBadgeLearnMoreLink",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCullFactorPixelThresholdShadowMapHighQuality",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugEnableDirectAudioOcclusion2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSampleAndRefreshRakPing",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRCCPhysicsSimulationLoadStatsReportingThresholdPercentHundredths",
+        "value": "5000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimDisableNonWorkspacePhysicsOwnerVis",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUGCValidationFixResetPhysicsError",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringTerrainMaterialTable2022",
+        "value": "",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntStartupInfluxHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagContentProviderPreloadHangTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsGLEnableSuperHQShadersExclusion",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderLocalLightFadeInMs",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableTelemetryV2Stat",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntAnimationLodFacsVisibilityDenominator",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderFixFog",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagTeleportPreloadingMetrics5",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagTopBarUseNewBadge",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSimStepPhysicsEnableTelemetry",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FLogNetwork",
+        "value": "7",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCanHideGuiGroupId",
+        "value": "32380007",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNewLightAttenuation",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringGetPlayerImageDefaultTimeout",
+        "value": "1",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugForceGenerateHSR",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPreloadTextureItemsOption4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntVertexSmoothingGroupTolerance",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppEnableFoundationColors7",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGlobalWindRendering",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableReportAbuseMenuRoact2",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableReportAbuseMenuRoactABTest2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsSettingsOnlyShowValidModes",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableV3MenuABTest3",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagPhysicsAddPlaceInstanceId",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixSensitivityTextPrecision",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagHighlightOutlinesOnMobile",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetResendRttMultiple",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAlwaysShowVRToggleV3",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerTickRate",
+        "value": "60",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetMtuValue1InBytes",
+        "value": "1280",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuChromeABTest4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOptimizeNetwork",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOptimizeNetworkTransport",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetLoopMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOptimizeServerTickRate",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetMtuValue2InBytes",
+        "value": "1240",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAddHapticsToggle",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerPhysicsUpdateRate",
+        "value": "60",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDisableFeedbackSoothsayerCheck",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntOptimizePingThreshold",
+        "value": "50",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimReportCPUInfo",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferOpenGL",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntLightstepHTTPTransportHundredthsPercent2",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntBootstrapperTelemetryReportingHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugVisualizerTrackRotationPredictions",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringInGameMenuChromeForcedUserIds",
+        "value": "1353919681",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntWaitOnRecvFromLoopEndedMS",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMegaReplicatorNetworkQualityProcessorUnit",
+        "value": "10",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkPrediction",
+        "value": "120",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOptimizeNetworkRouting",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsDisableDirect3D11",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntUserIdPlayerNameCacheSize",
+        "value": "33554432",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientLightingTechnologyChangedTelemetryHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRenderGrassHeightScaler",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuChromeABTest3",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugVisualizeAllPropertyChanges",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntMockClientLightingTechnologyIxpExperimentMode",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsEnableD3D10Compute",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferVulkan",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugVisualizationImprovements",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntHardwareTelemetryHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntReportRecordingDeviceInfoRateHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayRttPercent",
+        "value": "50",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPlayerNetworkUpdateRate",
+        "value": "60",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntWaitOnUpdateNetworkLoopEndedMS",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDisableNewIGMinDUA",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringErrorUploadToBacktraceBaseUrl",
+        "value": "http://opt-out.roblox.com",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntLargePacketQueueSizeCutoffMB",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugEnableInterpolationVisualize",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugEnableInterpolationVisualizer",
+        "value": "TRUE",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntHttpCurlConnectionCacheSize",
+        "value": "134217728",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntEmotesAnimationsPerPlayerCacheSize",
+        "value": "16777216",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientLightingEnvmapPlacementTelemetryHundredthsPercent",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCodecMaxOutgoingFrames",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringAltTelegrafHTTPTransportUrl",
+        "value": "http://opt-out.roblox.com",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringPerformanceSendMeasurementAPISubdomain",
+        "value": "opt-out",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRaknetBandwidthInfluxHundredthsPercentageV2",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRakNetResendBufferArrayLength",
+        "value": "256",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGoogleAnalyticsLoadPlayerHundredth",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSimIslandizerManager",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagReconnectDisabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCodecMaxIncomingPackets",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxProcessPacketsStepsPerCyclic",
+        "value": "5000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPlayerNetworkUpdateQueueSize",
+        "value": "20",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxProcessPacketsJobScaling",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkLatencyTolerance",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRaknetBandwidthPingSendEveryXSeconds",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGameBasicSettingsFramerateCap5",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFLogHttpTraceLight",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableFmodErrorsTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntConnectionMTUSize",
+        "value": "900",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxProcessPacketsStepsAccumulated",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugLightGridShowChunks",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetUseSlidingWindow4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntLmsClientRollout2",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppExitModalDoNotShow",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringRobloxAnalyticsSubDomain",
+        "value": "opt-out",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuV3",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableGCapsHardwareTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugAnalyticsSendUserId",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableHardwareTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetMtuValue3InBytes",
+        "value": "1200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringCredit",
+        "value": "Potato Mode | @KiwisASkid on YT",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringHttpPointsReporterUrl",
+        "value": "http://opt-out.roblox.com",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppSystemBar",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableLightstepReporting2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagBatchAssetApi",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRakNetDatagramMessageIdArrayLength",
+        "value": "1024",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableSoundTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetNakResendDelayMsMax",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringAltHttpPointsReporterUrl",
+        "value": "http://opt-out.roblox.com",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringCrashUploadToBacktraceBaseUrl",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringAnalyticsEventStreamUrlEndpoint",
+        "value": "opt-out",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppExitModal2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAudioDeviceTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagGpuVsCpuBoundTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagBatchAssetApiNoFallbackOnFail",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagQueueDataPingFromSendData",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAnimationClipMemCacheEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringTelegrafHTTPTransportUrl",
+        "value": "http://opt-out.roblox.com",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntReportOutputDeviceInfoRateHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagInGameMenuV1FullScreenTitleBar",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGpuGeometryManager7",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringRobloxAnalyticsURL",
+        "value": "http://127.0.0.1:443/",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfThreads",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntTaskSchedulerThreadMin",
+        "value": "3",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetClockDriftAdjustmentPerPingMillisecond",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableCommandAutocomplete",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBetaFacialAnimation2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagLoadCharacterLayeredClothingProperty2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableDynamicHeadByDefault",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntVoiceChatVolumeThousandths",
+        "value": "6000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAccessibilitySettingsAPIV2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAccessibilitySettingsEffectsInCoreScripts2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAccessibilitySettingsEffectsInExperienceChat",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAccessibilitySettingsInExperienceMenu2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagInGameMenuV1ExitModal",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagInGameMenuV1LeaveToHome",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLargeReplicatorEnabled6",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLargeReplicatorWrite5",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLargeReplicatorRead5",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGlobalSettingsEngineModule3",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagLargeReplicatorEngineModule",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLargeReplicatorSerializeRead2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLargeReplicatorSerializeWrite2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGameBasicSettingsFramerateCap",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDebugRestrictGCDistance",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGraphicsOptimizationModeMaxFrameTimeTargetMs",
+        "value": "18",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGraphicsOptimizationModeMinFrameTimeTargetMs",
+        "value": "17",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGraphicsOptimizationModeFRMFrameRateTarget",
+        "value": "60",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVideoFixSoundVolumeRange",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderUnifiedLighting16",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntReplicatorAnimationTrackLimitPerAnimator",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagTouchscreenSupport",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetApplicationFeedbackScaleUpFactorHundredthPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagFastEndUpdateLoop",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetDetectNetUnreachable",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntJoinDataCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntInitialAccelerationLatencyMultTenths",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxAcceptableUpdateDelay",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerFramesBetweenJoins",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTimeBetweenSendConnectionAttemptsMS",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPerformanceControlReportingPeriodInMs",
+        "value": "700",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPerformanceControlFrameTimeMaxUtility",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientPacketHealthyAllocationPercent",
+        "value": "20",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntBufferCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntConnectingTimerInterval",
+        "value": "10",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientPacketMaxDelayMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetSelectTimeoutMs",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagReportGpuLimitedToPerfControl",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserCameraControlLastInputTypeUpdate",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOnlyDecrementCompletenessIfReplicating",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSolverStateReplicatedOnly2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntLuaGcParallelMinMultiTasks",
+        "value": "6",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxMissedWorldStepsRemembered",
+        "value": "2147483467",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableZstdDictionaryForClientSettings",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDisableOptimizedBytecode",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPreComputeAcceleratorArrayForSharingTimeCurve",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixTextureCompositorFramebufferManagement2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFasterPreciseTime4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugRenderCollectGpuCounters",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAnimatorSkipCopyPreviousRigKeyOnJointModification",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugNextGenReplicatorEnabledWriteCFrameColor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagKeepZeroInfluenceBones",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetCalculateApplicationFeedback2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSimCSGV3IncrementalTriangulationStreamingCompression",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagNetworkUseZstdWrapper",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientPacketExcessMicroseconds",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSmoothClusterTaskQueueMaxParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTimestepArbiterAngAccelerationThresholdThou",
+        "value": "2000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxReceiveToDeserializeLatencyMilliseconds",
+        "value": "10",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkQualityResponderMaxWaitTime",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFLogHttpTrace",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAddPublicGettersForGfxQualityAndFpsForTelemCounters2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVoiceChatServiceManagerUseAvatarChat",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntStartupTracingInfluxRollout",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFacialAnimationStreamingServiceUniverseSettingsEnableAudio",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsDisableVulkan11",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRunningBaseOrientationP",
+        "value": "450",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFlagUpdateVersion",
+        "value": "132",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPredictedOOMPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsCheckComputeSupport",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagWindowsLaunchAnalytics",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFLogHttpTraceError",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAddGameInstanceIdToSessionTracking",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntTaskSchedulerAutoThreadLimit",
+        "value": "6",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntV1MenuLanguageSelectionFeaturePerMillageRollout",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringCrashUploadToBacktraceWindowsPlayerToken",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDetectCrashEarlyPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringLightstepHTTPTransportUrlPath",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringLightstepHTTPTransportUrlHost",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsCrashOnLeaks",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFLogBatchAssetApiLog",
+        "value": "3",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntLoginTelemetryHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringGamesUrlPath",
+        "value": "/games/",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagBrowserTrackerIdTelemetryEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagReportFpsAndGfxQualityPercentiles",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntWriteFullDmpPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEphemeralCounterInfluxReportingEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntCrashReportingHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBatteryStateLogger",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferVulkan_enabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAvatarChatSettingsEnabled2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringCoreScriptBacktraceErrorUploadToken",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagMergeFakeInputEvents3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAcceleratorUpdateOnPropsAndValueTimeChange",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfSchedulers",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagReplicatorSeparateVarThresholds",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientPacketMaxFrameMicroseconds",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNewCameraControls_SpeedAdjustEnum",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntJoinDataItemEstimatedCompressionRatioHundreths",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimSmoothedRunningController2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntReplicationDataCacheNumParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagCanClientReplicateProp",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfSemaphores",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTimestepArbiterAccelerationModelFactorThou",
+        "value": "50000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerBandwidthPlayerSampleRateFacsOverride",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugAvatarChatVisualization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableZstdForClientSettings",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSmoothMouseSpringFrequencyTenths",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagCorrectServerReplicatorStatsIP",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagNextGenRepRollbackOverbudgetPackets",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableInGameMenuSongbirdABTest",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTaskSchedulerJobInitThreads",
+        "value": "6",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetEnablePoll",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSendItemLimit",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysicsReceiveNumParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkClusterPacketCacheNumParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRuntimeConcurrency",
+        "value": "12",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntFrameRateMSToReduceTouchEvents",
+        "value": "30",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClusterCompressionLevel",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAnimatorEnableNewAdornments",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetApplicationFeedbackMaxSpeedBPS",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntInterpolationMaxDelayMSec",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetUnblockSelectOnShutdownByWritingToSocket",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfConditions",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTaskSchedulerJobInGameThreads",
+        "value": "6",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagRakNetDetectRecvThreadOverload",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntBatchThumbnailResultsSizeCap",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntGameNetCompressionLodByteBudgetThresholdPct",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkQualityResponderUnit",
+        "value": "10",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntBufferCompressionThreshold",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePerformanceControlService",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagReplicatorCheckReadTableCollisions",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagReplicateCreateToPlayer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAnimatorAnywhere",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSimSolverResponsiveness",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkInProcessLimitGameplayMsClient",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerBandwidthPlayerSampleRate",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClientNetworkInfluxHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfDPCs",
+        "value": "64",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntRakNetApplicationFeedbackScaleUpThresholdPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetworkSchemaCompressionRatio",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMaxDataPacketPerSend",
+        "value": "100000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMegaReplicatorNumParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntActivatedCountTimerMSMouse",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSendRakNetStatsInterval",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDebugPerformanceControlFrameTime",
+        "value": "2",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClusterEstimatedCompressionRatioHundredths",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPerformanceControlFrameTimeMax",
+        "value": "1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfLatches",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSendGameServerDataMaxLen",
+        "value": "9999999",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRuntimeMaxNumOfMutexes",
+        "value": "1000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntInterpolationNumParallelTasks",
+        "value": "5",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntActivatedCountTimerMSKeyboard",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntServerRakNetBandwidthPlayerSampleRate",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntClusterSenderMaxUpdateBandwidthBps",
+        "value": "2100000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntBandwidthManagerDataSenderMaxWorkCatchupMs",
+        "value": "2100000000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntPhysHitRegSyncRate",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftArmThresholdBack",
+        "value": "23",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnhanceHitdetection",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDynamicHitbox",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetCompHitRegBuffer",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetPrioHitRegHighPingBoost",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftArmThresholdSide",
+        "value": "40",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftArmThresholdFront",
+        "value": "27",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntHitRegLatencyComp",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntNetPrioritizeHitRegPackets",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAccurateHitbox",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOptimizeHitreg",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLowLatencyHitreg",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSmoothHitreg",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringDebugGraphicsPreferredGPUName",
+        "value": "RTX 3080",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftLegThresholdBack",
+        "value": "40",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftLegThresholdFront",
+        "value": "40",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationLeftLegThresholdSide",
+        "value": "36",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightArmThresholdBack",
+        "value": "46",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightArmThresholdFront",
+        "value": "50",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightArmThresholdSide",
+        "value": "80",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightLegThresholdBack",
+        "value": "80",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightLegThresholdFront",
+        "value": "80",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationRightLegThresholdSide",
+        "value": "76",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationTorsoThresholdBack",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationTorsoThresholdFront",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntUGCValidationTorsoThresholdSide",
+        "value": "200",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFastHitDetection",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagHighPrecisionHitBox",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLowpingHitreg",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGlobalWindActivated",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeScalePerLayerCollector",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSmoothTerrainPhysicsCacheSize",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNewOptimizeNoCollisionPrimitiveInMidphase637",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableVRFTUXExperienceV2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeConnection",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCoreGuiSelfViewVisibilityFixed",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringAltTelegrafAddress",
+        "value": "127.0.0.1",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUpdateHTTPCookieStorageFromWKWebView",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewRemoveVPFWhenClosed",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewUpdatedCamFraming",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVRBackpackImproved",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntTextureCompositorLowResFactor",
+        "value": "4",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInAppShell3",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVisBugChecksThreadYield",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntCAP1209DataSharingTOSVersion",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagVoiceChatTurnOnMuteUnmuteNotificationHack",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntCAP1544DataSharingUserRolloutPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVideoTextureSupportHardwareRender2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInReportMenu",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGraphicsTextureCopy",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFRMRefactor",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNotificationsNoLongerRequireControllerState",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagJointIrregularityOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVRFixCursorJitterLua",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringGraphicsDisableUnalignedDxtGPUNameBlacklist",
+        "value": "null",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewFixes",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNotificationPluginSignalRReadEvents",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderDebugCheckThreading2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfieViewEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnablePerfRenderStatsCollection2",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXAdaptiveScrollingItemResetFix2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimSolverOptimizeGeometricStiffness4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagMouseGetPartOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagStudioDataCollectionAddBasicNotification",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInCaptureMenu",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixParticleEmissionBias2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntHttpParallelLimit_RequestExperienceNotificationService",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAssetPreloadingUrlVersionEnabled2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntDefaultTimeoutTimeMs",
+        "value": "10000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInPlayerList",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInAvatarExp",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSortKeyOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCAP1209EnableDataSharingUI4",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserFixLoadAnimationError",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableBetterHapticsResultHandling",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringAnalyticsNS1BeaconConfig",
+        "value": "https://127.0.0.1:443/|g2hjxw|https://127.0.0.1:443/|g2g5dg|https://127.0.0.1:443/|148d53m",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewTweaksPass",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagToastNotificationsResendDisplayOnInit",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimDcdRecompUseClosedVoxel4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewHumanoidNilCheck",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeGuiService",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagMockOpenSelfViewForCameraUser",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXFixAdaptiveScrollingSnapAndroid",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUseNotificationServiceIsConnected",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagDebugOverrideDPIScale",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVRMouseMoveOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableChromeFTUX",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAvatarChatIncludeSelfViewOnTelemetry",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableChildrenLockFromLua",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOptimizePartsInPart",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppEnableParentalControlExperiment",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixSelfViewPopin",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOpenCloudV1CreateUserNotificationAsync",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixParticleAttachmentCulling",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntAXAdaptiveScrollingJustSelectedMillis",
+        "value": "2000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPreferredTextSizeSettingBetaFeature",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagGuiHidingApiSupport2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderShadowSkipHugeCulling",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXPortraitSplitAdaptiveScrollingFix2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugDeterministicParticles",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderEnableGlobalInstancingD3D11",
+        "value": "false",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeSettingInMenus2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagUnifyLegacyJointGeometry",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixIGMTabTransitions",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXAdaptiveScrollingAvatarEditor2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagShaderLightingRefactor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDisableChromeV3StaticSelfView",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderSkipReadingShaderData",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagShoeSkipRenderMesh",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixChunkLightingUpdate2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringWebviewUrlAllowlist",
+        "value": "",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSyncWebViewCookieToEngine2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntStudioExternalNotificationImplMessageWriteTimeOut",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMacWebViewTelemetryThrottleHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimSkipVoxelCDECMerge",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableRemoveIsFromToastNotification",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntStudioResendDisconnectNotificationInterval",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXAdaptiveScrollingImprovementIXPEnabled",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixReducedMotionStuckIGM2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringTelegrafAddress",
+        "value": "127.0.0.1",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixSettingsHubVRBackgroundError",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCAP1544UseNewDataSharingRollout",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagUseVisBugChecks",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInExperienceMenu",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUserEnableCameraToggleNotification",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSignalRNotificationManagerMaybeStart",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSettingsHubIndependentBackgroundVisibility",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOptimizeInstanceQueries",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugEnableVRFTUXExperienceInStudio",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixEmotesMenuVR",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagInExperienceUpsellSelfViewFix",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderLightGridEfficientTextureAtlasUpdate",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAdaptiveScrollingFrameOnServer",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAdsPreloadInteractivityAssets",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagToastNotificationsUpdateEventParams",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntPreferredTextSizeSettingBetaFeatureRolloutPercent",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOptimizeClusterCacheAlloc",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntVRTouchControllerTransparency",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppGenreUnderConstruction",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInPurchasePrompt",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntOcclusionCullingBetaFeatureRolloutPercent",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntVoiceChatMaxRecordedDataDeliveryIntervalMs",
+        "value": "2147483647",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewMoreNilChecks",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableIOSWebViewCookieSyncFix",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntBloomFrmCutoff",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagSimRefactorCollisionGeometry2",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesAddFriends",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagToastNotificationsProtocolEnabled2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppsEnableParentalControlsTab",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagMigrateTextureManagerIsLocalAsset",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderEnableGlobalInstancingD3D10",
+        "value": "true",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXAdaptiveScrollingSnapItemEditor",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFStringTelemetryV2Url",
+        "value": "http://127.0.0.1:443",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagViewCollisionFadeToBlackInVR",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableVisBugChecks27",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntStudioWebView2TelemetryHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixOutdatedTimeScaleParticles",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTeleportClientAssetPreloadingHundredthsPercentage",
+        "value": "100000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFixForBulkPresenceNotifications",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugCodegenOptSize",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableCullableScene2OptimizeStep",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderTestEnableDistanceCulling",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagOcclusionCullingBetaFeature",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntCAP1209DataSharingRolloutPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntWindowsWebViewTelemetryThrottleHundredthsPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagUseNotificationsLocalization",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeScale",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEngineAPICloudProcessingUseNotificationClient",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntRefreshRateLowerBound",
+        "value": "120",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagAXSearchLandingPageIXPEnabled4",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagNotificationServiceIsConnectedProperty",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagWindowsReportAbuseNotification",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugStudioForceSystemDeprecationNotification",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntEnableVisBugChecksHundredthPercent27",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagClientToastNotificationsEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPreOptimizeNoCollisionPrimitive",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDeveloperToastNotificationsEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewLookUpHumanoidByType",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntContentProviderPreloadHangTelemetryHundredthsPercentage",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableChildrenLockFromLua2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixCountOfUnreadNotificationError",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLoginPageOptimizedPngs",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagRenderOptimizeDecalTransparencyInvalidation",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagCSGDecalOptimizeVB",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntMicroProfilerDpiScaleOverride",
+        "value": "100",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaMenuPerfImprovements",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEnableExperienceNotificationOptInPrompt",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesGameTile",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FStringInExperienceNotificationsLayer",
+        "value": "",
+        "type": "string",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewCameraDefaultButtonInViewPort",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagToastNotificationsReceivedAndDismissedSignals",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableAudioEmitterDistanceAttenuation",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixExitDialogBlockVRView",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagPreferredTextSizeStyleFixEventDescriptionExperienceTile",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagWindowsWebViewTelemetryEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDontRerenderForBadTexture",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagNotificationButtonTypeVariantMappingEmphasis",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntSelfViewTooltipLifetime",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnablePreferredTextSizeStyleFixesInAppShell4",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntEnableCullableScene2HundredthPercent3",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugSelfViewPerfBenchmark",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTimestepArbiterThresholdCFLThou",
+        "value": "300",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntFriendRequestNotificationThrottle",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewGetRidOfFalselyRenderedFaceDecal",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntBootstrapperWebView2InstallationTelemetryHundredthPercent",
+        "value": "0",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSquadToastNotificationsEnabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagEnableExperienceNotificationPrompts2",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagFixIGMBottomBarVisibility",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppGamesPagePreloadingDisabled",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntTeleportClientAssetPreloadingHundredthsPercentage2",
+        "value": "1000",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagVRLaserPointerOptimization",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAudioToggleVolumetricPanning",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuaAppEnableToastNotificationsCoreScripts4",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagLuauCodegen",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOptimizeNoCollisionPrimitiveInMidphaseCrash",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagSelfViewAvoidErrorOnWrongFaceControlsParenting",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagOptimizeIsA",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FIntTargetRefreshRate",
+        "value": "144",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagEngineAPISendNotificationClientAnalytics",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugGraphicsPreferMetal",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFFlagAnimatorPostProcessIK",
+        "value": "True",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "DFIntSimBlockLargeLocalToolWeldManipulationsThreshold",
+        "value": "-1",
+        "type": "int",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    },
+    {
+        "name": "FFlagDebugSkyGray",
+        "value": "False",
+        "type": "bool",
+        "enabled": true,
+        "bind": "",
+        "unapply_bind": "",
+        "cycle_states": []
+    }
+]
